@@ -291,6 +291,29 @@ PORTFOLIO = {
             "link": "https://github.com/Dguaicha/Personal-Website",
         },
         {
+            "title": "CS1 Arduino Coursework",
+            "description": "An AVR assembly program for an Arduino Nano that drives eight LEDs through binary output, Morse code, iteration checks, and a moving ping-pong pattern.",
+            "tags": [
+                "AVR assembly",
+                "Arduino Nano",
+                "Computer systems",
+                "Embedded programming",
+            ],
+            "link": "https://github.com/Dguaicha/CS1-Arduino-CW",
+        },
+        {
+            "title": "Slideshow Image Viewer — PPA Assignment 0",
+            "description": "A Java Swing slideshow viewer with Next and Previous controls and a fisheye image effect. It loads images from a local project folder.",
+            "tags": ["Java", "Swing", "Desktop application", "Image effects"],
+            "link": "https://github.com/Dguaicha/PPA-Assignment-0-Y1-CW0",
+        },
+        {
+            "title": "World of Zuul — PPA Year 1 Coursework",
+            "description": "A repository for my first-year Programming Practice and Applications coursework. The repository is currently empty, so implementation details are not yet available.",
+            "tags": ["Programming Practice and Applications", "Coursework", "In progress"],
+            "link": "https://github.com/Dguaicha/World-of-Zuul-PPA-Y1-CW1",
+        },
+        {
             "title": "LeetCode Solutions",
             "description": "A growing collection of solutions for algorithmic and data-structure problems, documenting practice in computational thinking, problem solving, and implementation.",
             "tags": [

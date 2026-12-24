@@ -184,6 +184,12 @@ PORTFOLIO = {
                 "NetBeans",
                 "Git / GitHub",
                 "C",
+                "Flask",
+                "FastAPI",
+                "Jinja",
+                "Django",
+                "React",
+                "Microsoft Excel",
             ],
         },
     ],
@@ -423,9 +429,16 @@ PORTFOLIO = {
             "file": "assets/documents/certificates/boarding school graduation certificate.jpg",
         },
         {
+            "title": "Cambridge IGCSE Statement of Results",
+            "issuer": "Cambridge Assessment International Education",
+            "date": "June 2023",
+            "description": "Official results for the International General Certificate of Secondary Education (IGCSE).",
+            "file": "assets/documents/certificates/igcse results.jpg",
+        },
+        {
             "title": "CS50x: Introduction to Computer Science",
             "issuer": "Harvard University",
-            "date": "DUMMY: Add completion date",
+            "date": "2025",
             "description": "Foundational computer science study covering programming, algorithms, data structures, and web development.",
             "file": "assets/documents/certificates/CS50x_certificate.pdf",
         },
@@ -451,7 +464,38 @@ PORTFOLIO = {
             "file": "assets/documents/certificates/CERTIFICADO CETEC PROGRAMACION INTELIGENCIA ARTIFICIAL-signed (1).pdf",
         },
     ],
-    "document_groups": [],
+    "document_groups": [
+        {
+            "title": "CV / Resume",
+            "items": [{"title": "Curriculum vitae", "file": None}],
+        },
+        {
+            "title": "Transcripts",
+            "items": [
+                {
+                    "title": "Academic transcripts and grades, including IELTS",
+                    "file": "assets/documents/transcripts/Academic trasncripts and grades including IELTS.pdf",
+                }
+            ],
+        },
+        {
+            "title": "References",
+            "items": [
+                {
+                    "title": "Academic and Professional Recommendation Letter",
+                    "file": "assets/documents/references/reference letter 1.pdf",
+                },
+                {
+                    "title": "Certificate of Recognition and Recommendation — Translators Ecuador",
+                    "file": "assets/documents/references/CERTIFICATE_OF_RECOGNITION_AND_RECOMMENDATION_DAYANA_VILLAGOMEZ_TRANSLATORS_ECUADOR.pdf",
+                },
+                {
+                    "title": "Letter of Recommendation — Mathematics & Computer Science",
+                    "file": "assets/documents/references/Recomendation letter 1_Alejandro Guaicha.pdf",
+                },
+            ],
+        },
+    ],
     "links": {
         "linkedin": "https://www.linkedin.com/in/david-villagómez-439066305",
         "github": "https://github.com/Dguaicha",

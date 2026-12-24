@@ -18,9 +18,9 @@ Open http://127.0.0.1:5000.
 - Edit biography, education, skills, projects, and public profile links in **content/portfolio.py**.
 - Update page structure in **templates/home.html**.
 - Adjust presentation in **static/css/site.css**.
-- Add images and intentionally public certificates under **static/assets/**.
+- Add images and intentionally public certificates or documents under **static/assets/**.
 
-The public contact area links to LinkedIn and GitHub. Keep private contact details, transcripts, recommendation letters, and unpublished résumé files outside this repository. Never commit passwords, API keys, or a database containing personal records.
+The public contact area links to LinkedIn and GitHub. The transcript and recommendation letters linked from the portfolio are intentionally public and are stored under **static/assets/documents/**. Keep unpublished résumé files, private contact details, passwords, API keys, and databases containing personal records out of the repository.
 
 ## Dependencies
 

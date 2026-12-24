@@ -1,10 +1,12 @@
 # Portfolio assets
 
-Add public images and approved certificate files here, then reference them from **content/portfolio.py**.
+Add public images, certificates, transcripts, and recommendation letters here, then reference them from **content/portfolio.py**.
 
 - **images/profile/** — portfolio portrait
 - **images/education/** — institution logos
 - **images/projects/** — project screenshots
 - **documents/certificates/** — certificates intentionally shared as portfolio credentials
+- **documents/transcripts/** — transcripts intentionally shared as portfolio credentials
+- **documents/references/** — recommendation letters intentionally shared as portfolio credentials
 
-Do not commit private contact details, transcripts, recommendation letters, or an unpublished résumé. Those folders are excluded by the root **.gitignore**.
+Only put documents intended for public access in the portfolio folders. Unpublished résumé files in **documents/resume/** remain excluded by the root **.gitignore**.

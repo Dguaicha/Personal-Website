@@ -498,7 +498,15 @@ PORTFOLIO = {
                 {
                     "title": "Academic transcripts and grades, including IELTS",
                     "file": "assets/documents/transcripts/Academic trasncripts and grades including IELTS.pdf",
-                }
+                },
+                {
+                    "title": "Foundation Year HEAR — Foundation Certificate",
+                    "file": "assets/documents/transcripts/HEAR_FoundationCertificate_KingsCollege.pdf",
+                },
+                {
+                    "title": "Foundation Year ROAR — Foundation Programme Transcript",
+                    "file": "assets/documents/transcripts/ROAR_Transcript_FoundationProgramme.pdf",
+                },
             ],
         },
         {

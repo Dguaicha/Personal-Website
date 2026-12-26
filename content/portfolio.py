@@ -461,7 +461,7 @@ PORTFOLIO = {
         {
             "title": "CS50x: Introduction to Computer Science",
             "issuer": "Harvard University",
-            "date": "2025",
+            "date": "2026",
             "description": "Foundational computer science study covering programming, algorithms, data structures, and web development.",
             "file": "assets/documents/certificates/CS50x_certificate.pdf",
         },

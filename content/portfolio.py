@@ -490,7 +490,7 @@ PORTFOLIO = {
     "document_groups": [
         {
             "title": "CV / Resume",
-            "items": [{"title": "Curriculum vitae", "file": None}],
+            "items": [{"title": "Curriculum vitae", "file": "assets/documents/resume/cv.pdf"}],
         },
         {
             "title": "Transcripts",

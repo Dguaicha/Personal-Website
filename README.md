@@ -20,7 +20,7 @@ Open http://127.0.0.1:5000.
 - Adjust presentation in **static/css/site.css**.
 - Add images and intentionally public certificates or documents under **static/assets/**.
 
-The public contact area links to LinkedIn and GitHub. The transcript and recommendation letters linked from the portfolio are intentionally public and are stored under **static/assets/documents/**. Keep unpublished résumé files, private contact details, passwords, API keys, and databases containing personal records out of the repository.
+The public contact area links to LinkedIn and GitHub. The CV, transcript, and recommendation letters linked from the portfolio are intentionally public and are stored under **static/assets/documents/**. Add the CV as **static/assets/documents/resume/cv.pdf**. Keep other unpublished résumé files, private contact details, passwords, API keys, and databases containing personal records out of the repository.
 
 ## Dependencies
 

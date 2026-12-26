@@ -9,5 +9,3 @@ instance/
 .DS_Store
 Thumbs.db
 
-# Private résumé files
-static/assets/documents/resume/

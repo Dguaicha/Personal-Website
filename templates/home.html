@@ -47,7 +47,10 @@
             <h1>{{ portfolio.name }}</h1>
             <p class="hero-headline">{{ portfolio.headline }}</p>
             <div class="d-flex flex-wrap gap-2 mt-4"><a class="btn btn-primary px-4" href="#education">Explore my
-                background</a>{% if portfolio.links.linkedin %}<a class="btn btn-outline-primary px-4" href="{{ portfolio.links.linkedin }}" target="_blank" rel="noopener">Connect on LinkedIn</a>{% endif %}
+                background</a><a class="btn btn-outline-primary px-4"
+                href="{{ url_for('static', filename=portfolio.cv_file) }}" target="_blank" rel="noopener">View my CV</a>{% if portfolio.links.linkedin %}<a class="btn btn-outline-primary px-4" href="{{ portfolio.links.linkedin }}" target="_blank" rel="noopener">Connect on LinkedIn</a>{% endif %}
+              {% if portfolio.email %}<a class="btn btn-outline-primary px-4"
+                href="mailto:{{ portfolio.email }}?subject=Portfolio%20inquiry">Email me</a>{% endif %}
             </div>
           </div>
         </div>
@@ -215,6 +218,8 @@
         </div>
         <div class="col-lg-5 text-lg-end">
           <div class="footer-contact">
+            {% if portfolio.email %}<a href="mailto:{{ portfolio.email }}?subject=Portfolio%20inquiry"><i class="bi bi-envelope" aria-hidden="true"></i> {{ portfolio.email }}</a>{% endif %}
+            {% if portfolio.phone %}<a href="tel:{{ portfolio.phone|replace(' ', '') }}"><i class="bi bi-telephone" aria-hidden="true"></i> Call {{ portfolio.phone }}</a><a href="sms:{{ portfolio.phone|replace(' ', '') }}"><i class="bi bi-chat-dots" aria-hidden="true"></i> Text {{ portfolio.phone }}</a>{% endif %}
             {% if portfolio.links.linkedin %}<a href="{{ portfolio.links.linkedin }}" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>{% endif %}
             {% if portfolio.links.github %}<a href="{{ portfolio.links.github }}" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>{% endif %}
           </div>

@@ -1,12 +1,15 @@
 """Edit this file to update the public information on the portfolio."""
 
+CV_FILE = "assets/documents/resume/David_Alejandro_Guaicha_Villagomez.pdf"
+
 PORTFOLIO = {
     "name": "David Alejandro Guaicha Villagomez",
     "short_name": "David Guaicha",
-    "email": "",
-    "phone": "",
+    "email": "dguaichaalejandro@gmail.com",
+    "phone": "+44 7466 861442",
     "location_line": "Quito, Ecuador · Singapore · London, UK | First-year student | Computer Science & Management",
     "headline": "BSc (Hons) Computer Science with Management · King's College London (KCL)",
+    "cv_file": CV_FILE,
     "about_paragraphs": [
         "My roots are in Ecuador, where my family shaped much of the way I see the world. My parents, particularly through the experiences and values my father developed after leaving his hometown and building a life in the city, brought home principles of humility, faith, discipline, and service. Growing up, these were not simply ideas but things we practiced. My family regularly volunteered, donated, collaborated with communities, and supported people in need—from children without families to the elderly and those living in poverty. Being involved in that work from an early age left me with a lasting conviction: whatever I build, learn, or become should ultimately have a purpose beyond myself.",
         "That conviction is at the centre of my ambition. I have always been drawn to science, mathematics, engineering, and the idea of solving problems that matter, and I eventually found computer science during the IB in Singapore. Since then, I have committed myself to learning it deeply—not because of money or prestige, but because I genuinely enjoy understanding how things work and how technology can be used to create a better future. My path has not been entirely straightforward; foundation studies gave me additional time to strengthen my mathematics and develop independently through courses, practice, and self-directed learning. Rather than seeing that as a setback, I chose to use it as an opportunity to grow. I am still learning, still improving, and still building toward the person I want to become: someone who combines technical ability with integrity, continual self-improvement, and a genuine desire to use what I know to help others and, in some small way, prevent problems before they become disasters.",
@@ -490,7 +493,12 @@ PORTFOLIO = {
     "document_groups": [
         {
             "title": "CV / Resume",
-            "items": [{"title": "Curriculum vitae", "file": "assets/documents/resume/cv.pdf"}],
+            "items": [
+                {
+                    "title": "Curriculum vitae",
+                    "file": CV_FILE,
+                }
+            ],
         },
         {
             "title": "Transcripts",
